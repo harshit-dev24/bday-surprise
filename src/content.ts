@@ -75,7 +75,7 @@ export interface MuseumContent {
 /* EDIT HER NAME + THE INTRO                                                   */
 /* --------------------------------------------------------------------------- */
 
-const birthdayName = "Mia";
+const birthdayName = "Khushu";
 
 export const museumContent: MuseumContent = {
   birthdayName,
@@ -97,7 +97,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m01",
       type: "image",
-      src: "/assets/memories/01.jpg",
+      src: "/assets/memories/01.jpeg",
       caption: "The first time I knew.",
       date: "Our first golden hour",
       side: "left",
@@ -106,9 +106,8 @@ export const museumContent: MuseumContent = {
     },
     {
       id: "m02",
-      type: "video",
-      src: "/assets/memories/02.mp4",
-      poster: "/assets/memories/02-poster.jpg",
+      type: "image",
+      src: "/assets/memories/02.jpeg",
       caption: "The first video I replayed until my cheeks hurt.",
       date: "Early days",
       side: "right",
@@ -118,7 +117,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m03",
       type: "image",
-      src: "/assets/memories/03.jpg",
+      src: "/assets/memories/03.jpeg",
       caption: "That terrible pizza. Still the best dinner of my life.",
       date: "Our first date, sort of",
       side: "left",
@@ -128,7 +127,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m04",
       type: "image",
-      src: "/assets/memories/04.jpg",
+      src: "/assets/memories/04.jpeg",
       caption: "My favorite hello is still you.",
       date: "Every time",
       side: "right",
@@ -138,7 +137,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m05",
       type: "image",
-      src: "/assets/memories/05.jpg",
+      src: "/assets/memories/05.jpeg",
       caption: "You stole my hoodie. I let you.",
       date: "Still missing it",
       side: "left",
@@ -147,8 +146,9 @@ export const museumContent: MuseumContent = {
     },
     {
       id: "m06",
-      type: "image",
-      src: "/assets/memories/06.jpg",
+      type: "video",
+      src: "/assets/memories/06.mp4",
+      poster: "/assets/memories/06-poster.jpeg",
       caption: "Kitchen dancing at 1 a.m., socks and all.",
       date: "Somewhere around 1 a.m.",
       side: "right",
@@ -158,7 +158,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m07",
       type: "image",
-      src: "/assets/memories/07.jpg",
+      src: "/assets/memories/07.jpeg",
       caption:
         "The way you laugh at your own joke before the punchline gets me every time.",
       date: "Every single day",
@@ -169,7 +169,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m08",
       type: "image",
-      src: "/assets/memories/08.jpg",
+      src: "/assets/memories/08.jpeg",
       caption:
         "Our first “I love you” — whispered, then said again, just to be sure.",
       date: "The night the world went quiet",
@@ -180,7 +180,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m09",
       type: "image",
-      src: "/assets/memories/09.jpg",
+      src: "/assets/memories/09.jpeg",
       caption: "Sunday morning. Nowhere to be. Exactly where I want to be.",
       date: "Sunday mornings",
       side: "left",
@@ -190,7 +190,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m10",
       type: "image",
-      src: "/assets/memories/10.jpg",
+      src: "/assets/memories/10.jpeg",
       caption: "We said it wasn't that cold. We were both lying.",
       date: "Our first cold walk",
       side: "right",
@@ -200,7 +200,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m11",
       type: "image",
-      src: "/assets/memories/11.jpg",
+      src: "/assets/memories/11.jpeg",
       caption: "Your hand finds mine without looking. Mine always finds you.",
       date: "Always",
       side: "left",
@@ -210,7 +210,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m12",
       type: "image",
-      src: "/assets/memories/12.jpg",
+      src: "/assets/memories/12.jpeg",
       caption:
         "20 reasons I love you: #1 is your laugh. #2 is the way you wear pink.",
       date: "Her 20th",
@@ -221,7 +221,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m13",
       type: "image",
-      src: "/assets/memories/13.jpg",
+      src: "/assets/memories/13.jpeg",
       caption:
         "The little café with the terrible playlist and absolutely perfect light.",
       date: "Our little ritual",
@@ -232,7 +232,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m14",
       type: "image",
-      src: "/assets/memories/14.jpg",
+      src: "/assets/memories/14.jpeg",
       caption: "Somewhere between all these days, “home” became you.",
       date: "All the in-between",
       side: "right",
@@ -243,7 +243,7 @@ export const museumContent: MuseumContent = {
       id: "m15",
       type: "video",
       src: "/assets/memories/15.mp4",
-      poster: "/assets/memories/15-poster.jpg",
+      poster: "/assets/memories/15-poster.jpeg",
       caption:
         "A twenty-second video that proves we are ridiculous. Perfectly us.",
       date: "No context needed",
@@ -253,8 +253,9 @@ export const museumContent: MuseumContent = {
     },
     {
       id: "m16",
-      type: "image",
-      src: "/assets/memories/16.jpg",
+      type: "video",
+      src: "/assets/memories/16.mp4",
+      poster: "/assets/memories/16-poster.jpeg",
       caption: "Golden hour, looking at you instead of the sunset.",
       date: "One ordinary Tuesday",
       side: "right",
@@ -264,7 +265,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m17",
       type: "image",
-      src: "/assets/memories/17.jpg",
+      src: "/assets/memories/17.jpeg",
       caption: "The night we talked until the sun caught us.",
       date: "Almost sunrise",
       side: "left",
@@ -273,8 +274,9 @@ export const museumContent: MuseumContent = {
     },
     {
       id: "m18",
-      type: "image",
-      src: "/assets/memories/18.jpg",
+      type: "video",
+      src: "/assets/memories/18.mp4",
+      poster: "/assets/memories/18-poster.jpeg",
       caption: "“Five more minutes” has never once meant five minutes.",
       date: "Every weekend",
       side: "right",
@@ -283,8 +285,9 @@ export const museumContent: MuseumContent = {
     },
     {
       id: "m19",
-      type: "image",
-      src: "/assets/memories/19.jpg",
+      type: "video",
+      src: "/assets/memories/19.mp4",
+      poster: "/assets/memories/19-poster.jpeg",
       caption: "Proof that ordinary days with you are the good ones.",
       date: "All the in-between",
       side: "left",
@@ -294,7 +297,7 @@ export const museumContent: MuseumContent = {
     {
       id: "m20",
       type: "image",
-      src: "/assets/memories/20.jpg",
+      src: "/assets/memories/20.jpeg",
       caption:
         "In every version of this life, I'd choose you. Happy 20th, my love.",
       date: "Today",
@@ -324,7 +327,7 @@ Whatever this next year holds, I'm on your side. Always.
 Happy 20th, my love.
 
 Forever yours,
-[Your name]`,
+Harshu`,
 
   /* ------------------------------------------------------------------------- */
   /* THE PERSONAL VIDEO MESSAGE                                                */
