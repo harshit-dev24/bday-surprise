@@ -344,11 +344,9 @@ Harshu`,
   personalVideo: {
     type: "mp4",
     src: "/assets/personal-message.mp4",
-    poster: "/assets/personal-message-poster.jpg",
+    poster: "/assets/personal-message-poster.jpeg",
     title: "One last thing, for you",
     captionsSrc: "/assets/personal-message.vtt",
-    transcript:
-      "[Placeholder transcript] This is where the words from your video message can live. Replace this with an honest transcription (or a short summary) so the message is accessible and easy to revisit without sound.",
   },
 
   /* ------------------------------------------------------------------------- */
