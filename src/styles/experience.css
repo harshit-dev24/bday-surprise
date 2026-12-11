@@ -535,17 +535,6 @@
   height: 9px;
 }
 
-.exhibit-plaque__date {
-  margin-left: auto;
-  color: #b26f7e;
-  font-family: var(--font-serif);
-  font-size: 0.78rem;
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  text-transform: none;
-}
-
 .exhibit-plaque__caption {
   margin: 11px 0 12px;
   color: #3a2528;
@@ -1557,30 +1546,6 @@
   text-wrap: balance;
 }
 
-.lightbox__caption {
-  color: #80666c;
-  font-size: 0.78rem;
-  line-height: 1.7;
-}
-
-.lightbox__date {
-  display: block;
-  margin-bottom: 9px;
-  color: #b06a79;
-  font-family: var(--font-serif);
-  font-size: 1.05rem;
-  font-style: italic;
-}
-
-.lightbox__caption-alt {
-  display: block;
-  margin-top: 12px;
-  color: #a2878b;
-  font-size: 0.66rem;
-  font-style: italic;
-  line-height: 1.6;
-}
-
 .lightbox__signature {
   display: flex;
   align-items: center;
@@ -2283,10 +2248,6 @@
     gap: 6px 10px;
     padding-right: 15px;
     font-size: 0.46rem;
-  }
-
-  .exhibit-plaque__date {
-    font-size: 0.7rem;
   }
 
   .exhibit-plaque__caption {

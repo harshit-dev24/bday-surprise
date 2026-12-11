@@ -20,7 +20,7 @@ interface ExhibitPlaqueProps {
 
 /**
  * The real DOM plaque. The 3D frame carries the object; this carries the
- * legible, screen-reader-friendly caption, date and controls.
+ * legible, screen-reader-friendly caption and controls.
  */
 export function ExhibitPlaque({
   memory,
@@ -76,9 +76,6 @@ export function ExhibitPlaque({
             "photograph"
           )}
         </span>
-        {memory.date ? (
-          <time className="exhibit-plaque__date">{memory.date}</time>
-        ) : null}
       </div>
 
       <p

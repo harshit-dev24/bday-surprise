@@ -113,7 +113,6 @@ export function Lightbox({
       role="dialog"
       aria-modal="true"
       aria-labelledby="lightbox-title"
-      aria-describedby="lightbox-caption"
       ref={dialogRef}
       onPointerDown={(event) => {
         if (event.target === event.currentTarget) onClose();
@@ -251,11 +250,6 @@ export function Lightbox({
           <h2 id="lightbox-title" className="lightbox__title">
             {memory.caption}
           </h2>
-          <p id="lightbox-caption" className="lightbox__caption">
-            {memory.date ? <span className="lightbox__date">{memory.date}</span> : null}
-            A closer look at a moment I want to keep forever.{" "}
-            <span className="lightbox__caption-alt">{memory.alt}</span>
-          </p>
           <div className="lightbox__signature" aria-hidden="true">
             <span />
             <span>with love</span>
